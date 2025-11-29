@@ -165,7 +165,7 @@ docker compose up
 # Background
 docker compose up -d
 
-# Rebuild and start
+# Rebuild and start (Otherwise if the image exists without --build it would take the cached image)
 docker compose up --build
 ```
 
